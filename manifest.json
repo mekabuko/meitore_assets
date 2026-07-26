@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "playlists": [
     {
       "id": "beginner",
@@ -62,6 +62,559 @@
           "description": "今回は、体の感覚を意識したマインドフルネス瞑想を行います。前回は主に呼吸に集中しましたが、今回は、体の感覚を意識して、マインドフルネス瞑想の練習をしていきましょう。「いま、ここ」に集中した「マインドフルネスな状態」を作るためには、いろいろな方法があると思います。ぜひ、自分にあった方法を見つけてみてください。",
           "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/beginner/7.mp3",
           "thumbnailKey": "beginner/7"
+        }
+      ]
+    },
+    {
+      "id": "body_scan",
+      "title": "ボディスキャン",
+      "description": "身体に意識を向ける、ボディスキャン瞑想を行いましょう。",
+      "thumbnailKey": "body_scan/placeholder",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/body_scan/all.jpg",
+      "tracks": [
+        {
+          "id": "body_scan_all",
+          "title": "ボディスキャン瞑想",
+          "subtitle": "〜ゆっくりと全身に意識を向ける〜",
+          "description": "マインドフルネス瞑想の一種で、体に意識を向ける、ボディスキャン瞑想を行います。お腹を中心に、全身に順番に意識を向けていきましょう。",
+          "variants": [
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/all_10.mp3"
+            }
+          ],
+          "thumbnailKey": "body_scan/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/body_scan/all.jpg"
+        },
+        {
+          "id": "body_scan_energy",
+          "title": "ボディスキャン・マインドフルネス瞑想",
+          "subtitle": "〜エネルギー〜",
+          "description": "マインドフルネス瞑想の一種で、体に意識を向ける、ボディスキャン瞑想を行います。今回は、「エネルギー」をテーマに、活力の源泉と考えられる体の部位である「お腹（丹田）」「腰」「胸（心臓）」に意識を向けていきます。また、BGMはエネルギーが湧いてくるような、「朝」のイメージ音声です。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/energy_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/energy_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/energy_10.mp3"
+            }
+          ],
+          "thumbnailKey": "body_scan/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/body_scan/energy.jpeg"
+        },
+        {
+          "id": "body_scan_relax",
+          "title": "ボディスキャン・マインドフルネス瞑想",
+          "subtitle": "〜リラックス〜",
+          "description": "マインドフルネス瞑想の一種で、体に意識を向ける、ボディスキャン瞑想を行います。今回は、「リラックス」をテーマに、緊張が現れやすい体の部位である「肩」「首」「眉間」に意識を向けていきます。また、BGMはリラックス効果の高い「雨」のイメージ音声です。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/relax_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/relax_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/relax_10.mp3"
+            }
+          ],
+          "thumbnailKey": "body_scan/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/body_scan/relax.jpeg"
+        },
+        {
+          "id": "body_scan_sensitive",
+          "title": "ボディスキャン・マインドフルネス瞑想",
+          "subtitle": "〜センシティブ〜",
+          "description": "マインドフルネス瞑想の一種で、体に意識を向ける、ボディスキャン瞑想を行います。今回は、「センシティブ」をテーマに、感覚の鋭い体の部位である「目」「手」「足」に意識を向けていきます。また、BGMは「森林浴」のイメージ音声です。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/sensitive_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/sensitive_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/body_scan/sensitive_10.mp3"
+            }
+          ],
+          "thumbnailKey": "body_scan/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/body_scan/sensitive.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "image_mindfullness",
+      "title": "イメージ・マインドフルネス瞑想",
+      "description": "自然の音とイメージを使って、リラックスしながら瞑想しましょう。",
+      "thumbnailKey": "image_mindfullness/placeholder",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/forest.png",
+      "tracks": [
+        {
+          "id": "image_mindfullness_forest",
+          "title": "森林浴のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「森の音」と「森林浴のイメージ」と共に、静かに聞こえる小鳥の声や木々の音に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/forest_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/forest_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/forest_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/forest.png"
+        },
+        {
+          "id": "image_mindfullness_rain",
+          "title": "雨のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「雨の音」と「静かに降る雨のイメージ」と共に、静かに降る雨の音に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/rain_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/rain_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/rain_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/rain.png"
+        },
+        {
+          "id": "image_mindfullness_river",
+          "title": "川のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「川の音」と「静かに流れる川のイメージ」と共に、静かに流れる小川の音に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/river_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/river_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/river_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/river.png"
+        },
+        {
+          "id": "image_mindfullness_beach",
+          "title": "砂浜のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「波の音」と「砂浜のイメージ」と共に、リズミカルに繰り返す波の音に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/beach_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/beach_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/beach_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/beach.png"
+        },
+        {
+          "id": "image_mindfullness_morning",
+          "title": "朝のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「朝をイメージさせる音」と「清々しい朝のイメージ」と共に、小鳥のさえずりや風の吹き抜ける音に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/morning_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/morning_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/morning_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/morning.png"
+        },
+        {
+          "id": "image_mindfullness_evening",
+          "title": "夕暮れのイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「夕暮れのイメージ」と共に、聞こえてくる鈴虫の鳴き声や風に揺れる草木の音に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/evening_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/evening_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/evening_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/evening.png"
+        },
+        {
+          "id": "image_mindfullness_waterfall",
+          "title": "滝のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「滝の音とイメージ」と共に、静かに流れ落ちる水の音に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/waterfall_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/waterfall_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/waterfall_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/waterfall.png"
+        },
+        {
+          "id": "image_mindfullness_fire",
+          "title": "焚き木のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「焚き木の音」と「燃える薪と炎のイメージ」と共に、燃える炎とパチパチ弾ける焚き木の音に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/fire_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/fire_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/fire_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/fire.png"
+        },
+        {
+          "id": "image_mindfullness_night",
+          "title": "夜のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「夜のイメージ」と共に、静かな夜の森の中、聞こえてくる虫やフクロウの鳴き声に耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/night_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/night_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/night_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/night.png"
+        },
+        {
+          "id": "image_mindfullness_mountain",
+          "title": "山のイメージ瞑想",
+          "subtitle": "イメージマインドフルネス瞑想",
+          "description": "自然の音とイメージを使って瞑想をしていきます。今回は「山のイメージ」と共に、風の音や揺れる木々の音、小鳥のさえずりに耳を傾けながら、「いま、ここ」に集中する瞑想をしていきましょう。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/mountain_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/mountain_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/image_mindfullness/mountain_10.mp3"
+            }
+          ],
+          "thumbnailKey": "image_mindfullness/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/image_mindfullness/mountain.png"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "title": "おやすみ前の瞑想",
+      "description": "おやすみ前の瞑想です。睡眠導入としてもご利用いただけます。",
+      "thumbnailKey": "sleep/placeholder",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/sleep/waterDrop.jpg",
+      "tracks": [
+        {
+          "id": "sleep_water_drop",
+          "title": "おやすみの準備をする瞑想",
+          "subtitle": "水滴の落ちる音",
+          "description": "おやすみ前の瞑想として、自律訓練法をベースにしたリラクゼーションを行っていきましょう。水滴が落ちる音に合わせて気持ちをリラックスさせ、全身を眠りに導いていきます。眠くなってきたら、そのまま眠ってしまって構いません。そのため、終わりの合図はございませんので、ご注意ください。",
+          "variants": [
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/sleep/waterDrop_10.mp3"
+            }
+          ],
+          "thumbnailKey": "sleep/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/sleep/waterDrop.jpg"
+        },
+        {
+          "id": "sleep_deep_breath",
+          "title": "おやすみの準備をする瞑想",
+          "subtitle": "深呼吸でリラックス",
+          "description": "おやすみ前の瞑想として、深呼吸を用いたリラクゼーションを行っていきましょう。呼吸に意識を集中し、しっかりと深呼吸をすることで心身をリラックスさせ、全身を眠りに導いていきます。眠くなってきたら、そのまま眠ってしまって構いません。そのため、終わりの合図はございませんので、ご注意ください。",
+          "variants": [
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/sleep/deepBreath_10.mp3"
+            }
+          ],
+          "thumbnailKey": "sleep/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/sleep/deepBreath.jpg"
+        }
+      ]
+    },
+    {
+      "id": "prescription",
+      "title": "症状別の処方箋瞑想",
+      "description": "症状に合わせた、瞑想を行っていきましょう。",
+      "thumbnailKey": "prescription/placeholder",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/prescription/pressure.png",
+      "tracks": [
+        {
+          "id": "prescription_pressure",
+          "title": "プレッシャーを感じる時の瞑想",
+          "subtitle": "〜症状別の処方箋瞑想〜",
+          "description": "今回は、プレッシャーを感じている時、それを和らげるための瞑想をしていきます。しっかりと長く、腹の底まで息を吐き切ることで、副交感神経が優位になり、プレッシャーを緩和する効果があると言われています。",
+          "variants": [
+            {
+              "durationMin": 3,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/prescription/pressure_3.mp3"
+            },
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/prescription/pressure_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/prescription/pressure_10.mp3"
+            }
+          ],
+          "thumbnailKey": "prescription/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/prescription/pressure.png"
+        },
+        {
+          "id": "prescription_pain",
+          "title": "痛みを和らげる瞑想",
+          "subtitle": "〜症状別の処方箋瞑想〜",
+          "description": "今回は、体に痛みがある時、それを和らげるための瞑想をしていきます。痛みを意識し、言語化、しっかりと認識することで、痛みの感覚を緩和することができると言われています。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/prescription/pain_5.mp3"
+            }
+          ],
+          "thumbnailKey": "prescription/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/prescription/pain.png"
+        }
+      ]
+    },
+    {
+      "id": "omnibus",
+      "title": "オムニバス",
+      "description": "いろいろな種類の瞑想です。",
+      "thumbnailKey": "omnibus/placeholder",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/mindfulness.jpg",
+      "tracks": [
+        {
+          "id": "omnibus_mindfulness",
+          "title": "呼吸に集中",
+          "subtitle": "〜マインドフルネス瞑想〜",
+          "description": "「マインドフルネス瞑想」と呼ばれる、「今、この瞬間」に集中する瞑想を行っていきます。「いま、ここ」に集中することで、自分自身を雑念やストレスから開放する練習を行います。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/mindfulness_5.mp3"
+            },
+            {
+              "durationMin": 10,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/mindfulness_10.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/mindfulness.jpg"
+        },
+        {
+          "id": "omnibus_deep_breath",
+          "title": "深呼吸でリラックス",
+          "subtitle": "深呼吸でリラックス",
+          "description": "「身体を調え、呼吸を整えれば、心が整う」と言われるほど、瞑想をする上で、呼吸は非常に重要です。その呼吸の中で、最も基本となる「深呼吸」に焦点を当てます。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/deepBreath_5.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/deepBreath.jpg"
+        },
+        {
+          "id": "omnibus_relax",
+          "title": "反動リラックス",
+          "subtitle": "〜漸進的筋弛緩法〜",
+          "description": "「漸進的筋弛緩法」（ぜんしんてききんしかんほう）と呼ばれる、一度力を入れてから一気に脱力する（反動をつける）ことで、緊張をほぐし、リラックスする方法を練習します。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/relax_5.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/relax.jpg"
+        },
+        {
+          "id": "omnibus_eye",
+          "title": "アイ(目)ストレッチ",
+          "subtitle": "〜眼精疲労の回復〜",
+          "description": "パソコンやスマホを使う機会が増えて、目が疲れている人も多いのではないでしょうか。アイ（目）ストレッチで疲れを取りながら、その感覚に集中するトレーニングをしましょう。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/eye_5.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/eye.jpg"
+        },
+        {
+          "id": "omnibus_box_breath",
+          "title": "ボックス呼吸法",
+          "subtitle": "〜心を落ち着かせる呼吸法〜",
+          "description": "吸う、止める、吐く、止める、の４つの動作を、同じ時間かけて行う呼吸法を、ボックス呼吸法と言います。しっかりとした呼吸を行うことで、心を落ち着かせることが出来ます。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/boxBreath_5.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/boxBreath.jpg"
+        },
+        {
+          "id": "omnibus_autogenic",
+          "title": "自律訓練法 入門",
+          "subtitle": "〜自分に語りかける瞑想〜",
+          "description": "自律訓練法とは、自らに語りかけることで、リラックスに導く、自己催眠の一種で、最も有名なリラクゼーション法の一つです。今回は、入門として、６つある手順のうちの最初の２つを練習します。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/autogenic_5.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/autogenic.jpg"
+        },
+        {
+          "id": "omnibus_bottle",
+          "title": "波とボトル",
+          "subtitle": "〜考えを手放すマインドフルネス瞑想〜",
+          "description": "自分自身を雑念やストレスから開放する練習をしましょう。波の音に合わせて呼吸し、浮かんできた考えは、イメージのボトルに詰めて、波に浮かべて手放していきます。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/bottle.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/bottle.jpg"
+        },
+        {
+          "id": "omnibus_body_scan",
+          "title": "ボディスキャン",
+          "subtitle": "〜体の感覚に集中〜",
+          "description": "体の各場所に意識を集中し、その部分の感覚を順番に確認する瞑想を、ボディスキャンと呼びます。身体の一箇所に集中することで、身体や心の調子を知ることが出来ると言われています。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/bodyScan_5.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/bodyScan.jpg"
+        },
+        {
+          "id": "omnibus_river",
+          "title": "川のせせらぎ",
+          "subtitle": "〜手放すマインドフルネス瞑想〜",
+          "description": "今回は、川のせせらぎに耳を傾けながら、浮かんできた考えは川の流れにまかせて、手放す練習をしましょう。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/river_5.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/river.jpg"
+        },
+        {
+          "id": "omnibus_numbering",
+          "title": "数足観",
+          "subtitle": "〜呼吸を数える禅の瞑想〜",
+          "description": "今回は、呼吸に集中する練習として、禅の瞑想の一つである、数息観に挑戦してみましょう。数息観とは、自分の呼吸と、その呼吸の数を数えることだけに集中する瞑想です。",
+          "variants": [
+            {
+              "durationMin": 5,
+              "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/omnibus/numbering_5.mp3"
+            }
+          ],
+          "thumbnailKey": "omnibus/placeholder",
+          "thumbnailUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/thumbnails/omnibus/numbering.jpg"
         }
       ]
     }
