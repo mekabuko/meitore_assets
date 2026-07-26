@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "playlists": [
+    {
+      "id": "beginner",
+      "title": "7日間の瞑想入門",
+      "description": "7日間で瞑想の基礎を練習する、入門コースです。",
+      "thumbnailKey": "beginner/1",
+      "tracks": [
+        {
+          "id": "beginner_1",
+          "title": "しっかり深呼吸",
+          "subtitle": "7日間の瞑想入門 第1回",
+          "description": "今回は、瞑想の最も基本となる動作、呼吸の練習を行います。気持ちよく深呼吸することで、身体を休憩モードに導きます。リラックスして、気持ちよく深呼吸を行いましょう。",
+          "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/beginner/1.mp3",
+          "thumbnailKey": "beginner/1"
+        },
+        {
+          "id": "beginner_2",
+          "title": "呼吸を数える",
+          "subtitle": "7日間の瞑想入門 第2回",
+          "description": "今回は、呼吸を数えることで、呼吸に集中し、雑念から心を開放する練習をしていきましょう。気持ちよく深呼吸しながら、ひとーつ、ふたーつ…と呼吸を数え上げていきましょう。身体だけではなく、心もリラックスさせられるはずです。",
+          "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/beginner/2.mp3",
+          "thumbnailKey": "beginner/2"
+        },
+        {
+          "id": "beginner_3",
+          "title": "身体の一部に意識を向ける",
+          "subtitle": "7日間の瞑想入門 第3回",
+          "description": "今回は、身体の１箇所に意識を向けて、集中する練習をしていきます。体の感覚に集中することで、呼吸に集中したときと同じく、意識を一点に集中することで、雑念から心を開放する効果が期待できます。",
+          "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/beginner/3.mp3",
+          "thumbnailKey": "beginner/3"
+        },
+        {
+          "id": "beginner_4",
+          "title": "全身に意識を向ける",
+          "subtitle": "7日間の瞑想入門 第4回",
+          "description": "今回は、全身に順番に意識を向けて、各場所の感覚に集中する「ボディスキャン」という瞑想を練習していきます。声に従って、体の感覚を意識することで、意識を集中させる練習をしていきましょう。同時に、身体の違和感や不調に早期に気づくための練習にもなります。",
+          "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/beginner/4.mp3",
+          "thumbnailKey": "beginner/4"
+        },
+        {
+          "id": "beginner_5",
+          "title": "雑念を手放す",
+          "subtitle": "7日間の瞑想入門 第5回",
+          "description": "今回は、呼吸に集中した瞑想をしながら、浮かんでくる雑念に気づき、それを手放す練習をします。瞑想をしていて、雑念が浮かんでしまうことは誰しも有ることです。それを「悪い」と判断せず、ただそのことに気づき、その雑念を手放し、また瞑想に集中し直すことが必要です。",
+          "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/beginner/5.mp3",
+          "thumbnailKey": "beginner/5"
+        },
+        {
+          "id": "beginner_6",
+          "title": "「いま、ここ」に集中",
+          "subtitle": "7日間の瞑想入門 第6回",
+          "description": "今回は、「いま、ここ」に集中する「マインドフルネス瞑想」を練習しましょう。マインドフルネス瞑想とは、アメリカのGoogleなどでも取り入れられていることで有名になった、禅の瞑想です。「いま、ここ」に集中する練習を行うことで、不安やプレッシャーにまけない強さと、一点に集中して成果を出す力を養うことができると言われています。",
+          "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/beginner/6.mp3",
+          "thumbnailKey": "beginner/6"
+        },
+        {
+          "id": "beginner_7",
+          "title": "マインドフルネス瞑想",
+          "subtitle": "7日間の瞑想入門 第7回",
+          "description": "今回は、体の感覚を意識したマインドフルネス瞑想を行います。前回は主に呼吸に集中しましたが、今回は、体の感覚を意識して、マインドフルネス瞑想の練習をしていきましょう。「いま、ここ」に集中した「マインドフルネスな状態」を作るためには、いろいろな方法があると思います。ぜひ、自分にあった方法を見つけてみてください。",
+          "audioUrl": "https://cdn.jsdelivr.net/gh/mekabuko/meitore_assets@master/beginner/7.mp3",
+          "thumbnailKey": "beginner/7"
+        }
+      ]
+    }
+  ]
+}
